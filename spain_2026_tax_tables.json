@@ -1,0 +1,168 @@
+{
+  "dataset": "spain-2026-tax-tables",
+  "version": "2026.1.0",
+  "currency": "EUR",
+  "source": "https://borderlessmath.com/en",
+  "irpf_personal_allowance_eur": 5550,
+  "irpf_base_general_regions": {
+    "madrid": {
+      "name_en": "Community of Madrid",
+      "name_es": "Comunidad de Madrid",
+      "combined_brackets": [
+        { "upTo": 12450, "rate": 0.18 },
+        { "upTo": 13362, "rate": 0.205 },
+        { "upTo": 19004, "rate": 0.232 },
+        { "upTo": 20200, "rate": 0.253 },
+        { "upTo": 35200, "rate": 0.283 },
+        { "upTo": 35425, "rate": 0.318 },
+        { "upTo": 57320, "rate": 0.364 },
+        { "upTo": 60000, "rate": 0.40 },
+        { "upTo": 300000, "rate": 0.43 },
+        { "upTo": null, "rate": 0.45 }
+      ]
+    },
+    "cataluna": {
+      "name_en": "Catalonia",
+      "name_es": "Cataluña",
+      "combined_brackets": [
+        { "upTo": 12450, "rate": 0.20 },
+        { "upTo": 17707, "rate": 0.24 },
+        { "upTo": 20200, "rate": 0.26 },
+        { "upTo": 33007, "rate": 0.29 },
+        { "upTo": 35200, "rate": 0.335 },
+        { "upTo": 53407, "rate": 0.37 },
+        { "upTo": 60000, "rate": 0.40 },
+        { "upTo": 90000, "rate": 0.44 },
+        { "upTo": 120000, "rate": 0.46 },
+        { "upTo": 175000, "rate": 0.47 },
+        { "upTo": 300000, "rate": 0.48 },
+        { "upTo": null, "rate": 0.50 }
+      ]
+    },
+    "andalucia": {
+      "name_en": "Andalusia",
+      "name_es": "Andalucía",
+      "combined_brackets": [
+        { "upTo": 12450, "rate": 0.19 },
+        { "upTo": 13000, "rate": 0.215 },
+        { "upTo": 20200, "rate": 0.24 },
+        { "upTo": 21000, "rate": 0.27 },
+        { "upTo": 35200, "rate": 0.30 },
+        { "upTo": 60000, "rate": 0.37 },
+        { "upTo": 300000, "rate": 0.45 },
+        { "upTo": null, "rate": 0.47 }
+      ]
+    },
+    "valencia": {
+      "name_en": "Valencian Community",
+      "name_es": "Comunidad Valenciana",
+      "combined_brackets": [
+        { "upTo": 12000, "rate": 0.185 },
+        { "upTo": 12450, "rate": 0.205 },
+        { "upTo": 20200, "rate": 0.23 },
+        { "upTo": 22000, "rate": 0.26 },
+        { "upTo": 32000, "rate": 0.30 },
+        { "upTo": 35200, "rate": 0.33 },
+        { "upTo": 42000, "rate": 0.365 },
+        { "upTo": 60000, "rate": 0.415 },
+        { "upTo": 80000, "rate": 0.46 },
+        { "upTo": 140000, "rate": 0.485 },
+        { "upTo": 300000, "rate": 0.50 },
+        { "upTo": null, "rate": 0.54 }
+      ]
+    },
+    "galicia": {
+      "name_en": "Galicia",
+      "name_es": "Galicia",
+      "combined_brackets": [
+        { "upTo": 12450, "rate": 0.185 },
+        { "upTo": 20200, "rate": 0.2375 },
+        { "upTo": 35200, "rate": 0.299 },
+        { "upTo": 60000, "rate": 0.369 },
+        { "upTo": 300000, "rate": 0.45 },
+        { "upTo": null, "rate": 0.47 }
+      ]
+    },
+    "canarias": {
+      "name_en": "Canary Islands",
+      "name_es": "Canarias",
+      "combined_brackets": [
+        { "upTo": 12450, "rate": 0.185 },
+        { "upTo": 17707, "rate": 0.235 },
+        { "upTo": 20200, "rate": 0.255 },
+        { "upTo": 33007, "rate": 0.29 },
+        { "upTo": 35200, "rate": 0.335 },
+        { "upTo": 60000, "rate": 0.395 },
+        { "upTo": 90000, "rate": 0.46 },
+        { "upTo": 120000, "rate": 0.475 },
+        { "upTo": 300000, "rate": 0.485 },
+        { "upTo": null, "rate": 0.505 }
+      ]
+    },
+    "baleares": {
+      "name_en": "Balearic Islands",
+      "name_es": "Illes Balears",
+      "combined_brackets": [
+        { "upTo": 10000, "rate": 0.185 },
+        { "upTo": 12450, "rate": 0.2075 },
+        { "upTo": 20200, "rate": 0.2325 },
+        { "upTo": 30000, "rate": 0.2925 },
+        { "upTo": 35200, "rate": 0.325 },
+        { "upTo": 60000, "rate": 0.3975 },
+        { "upTo": 120000, "rate": 0.4675 },
+        { "upTo": 300000, "rate": 0.4775 },
+        { "upTo": null, "rate": 0.4975 }
+      ]
+    },
+    "general": {
+      "name_en": "Spain Standard Reference Scale",
+      "name_es": "Escala General de Referencia",
+      "combined_brackets": [
+        { "upTo": 12450, "rate": 0.19 },
+        { "upTo": 20200, "rate": 0.24 },
+        { "upTo": 35200, "rate": 0.30 },
+        { "upTo": 60000, "rate": 0.37 },
+        { "upTo": 300000, "rate": 0.45 },
+        { "upTo": null, "rate": 0.47 }
+      ]
+    }
+  },
+  "irpf_base_del_ahorro": [
+    { "upTo": 6000, "rate": 0.19 },
+    { "upTo": 50000, "rate": 0.21 },
+    { "upTo": 200000, "rate": 0.23 },
+    { "upTo": 300000, "rate": 0.27 },
+    { "upTo": null, "rate": 0.30 }
+  ],
+  "reta_autonomos_2026": {
+    "generic_expense_deduction_individual": 0.07,
+    "generic_expense_deduction_societario": 0.03,
+    "tarifa_plana_year1_monthly_eur_incl_mei": 87,
+    "monthly_brackets": [
+      { "upToMonthlyNet": 670, "monthlyCuotaEur": 200 },
+      { "upToMonthlyNet": 900, "monthlyCuotaEur": 220 },
+      { "upToMonthlyNet": 1166.7, "monthlyCuotaEur": 260 },
+      { "upToMonthlyNet": 1300, "monthlyCuotaEur": 291 },
+      { "upToMonthlyNet": 1500, "monthlyCuotaEur": 294 },
+      { "upToMonthlyNet": 1700, "monthlyCuotaEur": 299 },
+      { "upToMonthlyNet": 1850, "monthlyCuotaEur": 350 },
+      { "upToMonthlyNet": 2030, "monthlyCuotaEur": 370 },
+      { "upToMonthlyNet": 2330, "monthlyCuotaEur": 390 },
+      { "upToMonthlyNet": 2760, "monthlyCuotaEur": 415 },
+      { "upToMonthlyNet": 3190, "monthlyCuotaEur": 440 },
+      { "upToMonthlyNet": 3620, "monthlyCuotaEur": 465 },
+      { "upToMonthlyNet": 4050, "monthlyCuotaEur": 490 },
+      { "upToMonthlyNet": 6000, "monthlyCuotaEur": 530 },
+      { "upToMonthlyNet": null, "monthlyCuotaEur": 590 }
+    ]
+  },
+  "ley_beckham_art93_lirpf": {
+    "duration_tax_years": 6,
+    "flat_rate_up_to_600k": 0.24,
+    "rate_above_600k": 0.47,
+    "threshold_eur": 600000,
+    "foreign_passive_income_spanish_tax_rate": 0.0,
+    "employee_social_security_rate": 0.0647,
+    "employee_social_security_annual_cap_base_eur": 59000
+  }
+}
